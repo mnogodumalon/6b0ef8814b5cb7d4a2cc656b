@@ -1,0 +1,17 @@
+{
+  "MitgliederDialog.tsx": {
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "email": "z. B. anna@beispiel.de"
+  },
+  "TermineDialog.tsx": {
+    "titel": "z. B. Frühjahrskonzert",
+    "ort": "z. B. Stadthalle",
+    "beginn": "Wann beginnt der Termin?",
+    "ende": "Wann endet der Termin?"
+  },
+  "AnwesenheitenDialog.tsx": {
+    "termin": "Welcher Termin?",
+    "mitglied": "Welches Mitglied?"
+  }
+}

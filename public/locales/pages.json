@@ -1,0 +1,28 @@
+{
+  "pages": {
+    "en": {
+      "Abgesagte ausgeblendet": "Cancelled Hidden",
+      "Abgesagte sichtbar": "Cancelled Visible",
+      "Aktuell sind keine Termine geplant.": "No events are currently scheduled.",
+      "Alles erfasst — nächster Termin: {0}": "All recorded — next event: {0}",
+      "Alles erfasst.": "All recorded.",
+      "Als Nächstes: {0} am {1}{2}.": "Next up: {0} on {1}{2}.",
+      "Anwesenheit gesamt": "Total Attendance",
+      "Anwesenheit insgesamt": "Total Attendance",
+      "Anwesenheit noch nicht erfasst": "Attendance not yet recorded",
+      "Erfassen": "Record",
+      "Festlegen": "Set",
+      "Kommende Termine": "Upcoming Events",
+      "Mitglieder nach Stimme": "Members by Voice Part",
+      "Neuer Termin": "New Event",
+      "Offen": "Open",
+      "Stimme": "Voice Part",
+      "Teilnahme": "Participation",
+      "ist noch in Planung — jetzt fest oder abgesagt setzen.": "is still in planning — please set to confirmed or cancelled.",
+      "noch offen": "still open",
+      "sind noch in Planung — bitte fest oder abgesagt setzen.": "are still in planning — please set to confirmed or cancelled.",
+      "Öffnen": "Open"
+    }
+  },
+  "v": 1
+}
